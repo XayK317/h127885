@@ -1,0 +1,13 @@
+{
+  "name": "roamwell-sass-homework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A four-page responsive travel guide built with HTML and Sass.",
+  "scripts": {
+    "build": "sass scss/main.scss css/main.css --style=expanded",
+    "watch": "sass --watch scss/main.scss:css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}
